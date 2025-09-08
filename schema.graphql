@@ -1,0 +1,39 @@
+type ExampleEntity @entity {
+  id: ID!
+  address: Bytes!  # 地址类型
+  amount: BigInt!  # 大整数类型
+  message: String! # 字符串类型
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  transactionHash: Bytes!
+}
+
+# 示例：用户实体
+type User @entity {
+  id: ID!  # 用户地址
+  totalAmount: BigInt!
+  transactionCount: Int!
+  firstSeen: BigInt!
+  lastSeen: BigInt!
+}
+
+# 示例：交易实体
+type Transaction @entity {
+  id: ID!  # 交易哈希
+  from: Bytes!
+  to: Bytes!
+  amount: BigInt!
+  blockNumber: BigInt!
+  blockTimestamp: BigInt!
+  gasUsed: BigInt!
+  gasPrice: BigInt!
+}
+
+# 示例：统计实体
+type GlobalStat @entity {
+  id: ID!  # 固定ID，如 "global"
+  totalUsers: Int!
+  totalTransactions: Int!
+  totalVolume: BigInt!
+  lastUpdated: BigInt!
+}

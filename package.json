@@ -1,0 +1,22 @@
+{
+  "name": "my-subgraph",
+  "version": "0.1.0",
+  "description": "A subgraph template for indexing blockchain events",
+  "repository": "https://github.com/your-username/my-subgraph",
+  "license": "MIT",
+  "scripts": {
+    "codegen": "graph codegen",
+    "build": "graph build",
+    "deploy": "graph deploy --node https://api.thegraph.com/deploy/ your-username/my-subgraph",
+    "deploy-local": "graph deploy --node http://localhost:8020/ --ipfs http://localhost:5001 your-username/my-subgraph",
+    "create-local": "graph create --node http://localhost:8020/ your-username/my-subgraph",
+    "remove-local": "graph remove --node http://localhost:8020/ your-username/my-subgraph"
+  },
+  "dependencies": {
+    "@graphprotocol/graph-cli": "0.56.0",
+    "@graphprotocol/graph-ts": "0.31.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.9.5"
+  }
+}
